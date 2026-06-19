@@ -1,0 +1,15 @@
+venv/
+
+downloads/
+processed/
+
+trained_models/
+
+__pycache__/
+*.pyc
+
+.env
+
+*.pkl
+*.pt
+*.pth
