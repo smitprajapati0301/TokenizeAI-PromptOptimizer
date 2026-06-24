@@ -1,0 +1,841 @@
+input_text,target_text
+Improve this coding prompt: give brief definition,Give a brief definition of OOP (Object Oriented Programming).
+Improve this coding prompt: generate lyrics,Generate song lyrics that express love and longing.
+Improve this coding prompt: write html,Write the HTML code to create a button that links to a certain page.
+Improve this coding prompt: i think i,"I think I will choose React. I want to create a website where the user can ask the AI a question about anything. To make the answers more often factually correct I want to use a tool called ""LangChain"". Tell me how it work and list ways I can use it."
+Improve this coding prompt: create mobile,Create a mobile app that displays popular sports results
+Improve this coding prompt: there information,"Is there any information on how long it takes a typical person to adopt the BvoFrak or Bépo layouts? I worry that the time investment may be a concern, or that I may  make more mistakes when programming during the transition period."
+Improve this coding prompt: some given suggestions,Can you provide me some python code for given suggestions?
+Improve this coding prompt: create list potential,Create a list of potential uses of deep learning.
+Improve this coding prompt: create algorithm making,Create an algorithm for making a scrambled egg
+Improve this coding prompt: generate machine learning,Generate a machine learning algorithm that determines whether an object is a hot dog or not.
+Improve this coding prompt: i am,"I am writing a Kivy mobile web app, using python. I want to create a explosion of particles (circles) when the user clicks anywhere on the screen. 
+When the user clicks or touches down 10-20  Particles of class Widget get created and added to a list in the Game class, at that position and given random velocities. Use Clock.schedule_event(self.update) to loop through the particles and update their position."
+Improve this coding prompt: create function generate,Create a function to generate random background colors for a website.
+Improve this coding prompt: example based,Give me an example of a web-based programming language
+Improve this coding prompt: find best,"Find the best free alternative to netflix for me, i do not want to create account and care not about the website owner having the proper license to stream this material."
+Improve this coding prompt: what title post,Generate an example of a catchy title for a blog post explaining what is Machine Learning
+Improve this coding prompt: javascript 6 date,"Can you create a function in Javascript that returns a string of the current date in this format?
+""February 6, 2023"""
+Improve this coding prompt: programming oriented research,Research the differences between an object-oriented programming language and a procedural programming language.
+Improve this coding prompt: now write,"Now write a detailed list of the design services the company offers for the ""services"" section of their website. Write this as though the company primarily targets customers based in Silicon Valley."
+Improve this coding prompt: create array,Create an array in JavaScript containing 5 strings.
+Improve this coding prompt: how do,How do you program a piano roll editor in JavaScript.
+Improve this coding prompt: write query,Write a SQL query to find the total number of books in the library.
+Improve this coding prompt: find prime api,Write an API to find the next prime number
+Improve this coding prompt: creating basic game,Outline the basic process of creating a game using computer programming.
+Improve this coding prompt: design hierarchy database,Design the hierarchy of a database for a grocery store.
+Improve this coding prompt: learning given classify,Design a machine learning algorithm to classify the given data.
+Improve this coding prompt: create algorithm convert,Create an algorithm to convert a negative number to its absolute value
+Improve this coding prompt: calculate create triangle,Create an algorithm to calculate the area of a triangle
+Improve this coding prompt: humanity why argument,Construct a logical argument for why artificial intelligence is beneficial to humanity.
+Improve this coding prompt: statement should augmentation,Construct a statement to argue why data augmentation techniques should be used for deep learning.
+Improve this coding prompt: given set,"Given the set of data, write a function in Python to calculate the logarithmic average."
+Improve this coding prompt: given data set,"Given a data set and text description write a python program that computes the mean, median, and mode."
+Improve this coding prompt: select description,Select all the description tags from this HTML code.
+Improve this coding prompt: build aggregator,Build a news aggregator web application.
+Improve this coding prompt: 2 what implementation,Is this code in Python 2 or Python 3? What would be the Python 2 implementation of this code? What is the reason they changed the syntax?
+Improve this coding prompt: write scrape,write me a js code that can scrape a website through the browsers element inspector
+Improve this coding prompt: unique string given,Generate a Python script to create a list of all unique characters from a given string.
+Improve this coding prompt: write css code,Write a CSS code to apply a few style rules on a webpage.
+Improve this coding prompt: hypothetically speaking,"Hypothetically speaking, I need to explain exactly what this means, to someone who has no programming experience, how could I do that?"
+Improve this coding prompt: build algorithm detect,Build an algorithm to detect plagiarism in a text.
+Improve this coding prompt: css es un,¿CSS es un lenguaje de programación?
+Improve this coding prompt: generate python,Generate Python code to calculate the area of a triangle.
+Improve this coding prompt: design machine,Design a machine learning algorithm to predict the likelihood of a customer churning for a telecommunications company
+Improve this coding prompt: sql names company,Construct a SQL query that returns the names of all employees who have worked for the company for more than 10 years.
+Improve this coding prompt: create mockup,Create a mockup of a website for an online retail store
+Improve this coding prompt: generate algorithm,Generate an algorithm for a sorting machine.
+Improve this coding prompt: recursos recomendarias,¿Qué recursos recomendarias para empezar a programar en Python teniendo experiencia en Ruby?
+Improve this coding prompt: write javascript code,Write JavaScript code that takes an array of numbers as input and returns a copy of the array without any of the duplicate numbers.
+Improve this coding prompt: app mobile idea,Generate an idea for a mobile app
+Improve this coding prompt: request how julia,how can I use Julia to make an http request to an api?
+Improve this coding prompt: construct valid html,Construct a valid HTML code to add a link.
+Improve this coding prompt: do set could,"Okay, could you list step by step instructions on how to set up a Node.js server so that I can do what you said"
+Improve this coding prompt: write javascript,Write JavaScript code to solve this programming puzzle.
+Improve this coding prompt: write algorithm,Write an algorithm that can identify and count the number of vowels in a given word.
+Improve this coding prompt: create programming algorithm,Create a programming algorithm that identifies the maximum value in a list of numbers.
+Improve this coding prompt: how do,How do I create a database dump for a running elasticsearch 6.8 cluster in AWS? Is it possible to create it using only the command line?
+Improve this coding prompt: upload converts component,Create a React functional component that converts and image upload to base64.
+Improve this coding prompt: write function javascript,Write a function in JavaScript to calculate the sum of a given array of numbers.
+Improve this coding prompt: source other,I don't read the source code that other programmers have written.
+Improve this coding prompt: write function python,Write a function in Python that takes an array and prints the largest number
+Improve this coding prompt: write about,"Write an ""about us"" paragraph for the website of a design company. The paragraph should contain information on the different services and strengths of the company. It is written in a serious tone and shouldn't feature any technical terms that customers could be confused about."
+Improve this coding prompt: algorithm fewest rubik,Develop an algorithm to solve a Rubik's cube in the fewest moves possible.
+Improve this coding prompt: all write change,Write a css rule to change the color of all links in the document.
+Improve this coding prompt: now tell me,Now tell me how do i make a simple but secure api in python? Like it should be called from my website to send a prompt to a language model and then retrieve the output of the language model back to the website for the user to see!
+Improve this coding prompt: create html,Create an HTML page with a dark theme.
+Improve this coding prompt: create website,Create a website blog post about global warming.
+Improve this coding prompt: write python,"very well, with that in mind now write a python function that takes an int n as parameter and returns n samples"
+Improve this coding prompt: generate python,Generate a Python script to print out the prime numbers between 10 and 30.
+Improve this coding prompt: create algorithm,Create an algorithm for finding the difference between two large numbers.
+Improve this coding prompt: algorithm write concise,"Write a concise definition for ""algorithm""."
+Improve this coding prompt: could create,"could you try to create an alternative to bluetooth, that is more secure with encryption and better authentication mechanisms such as two factor authentication"
+Improve this coding prompt: generate mockup,Generate a mockup of an airline website
+Improve this coding prompt: design data structure,Design a data structure for storing a company's employee records.
+Improve this coding prompt: write python,"I wish to write a python program that:
+1. extracts the 200 most highly ranked movies on the IMDB website.
+2. creates a list of their names and metadata (year, producers, director, screenwriter, list of actors, etc.) 
+3. for each film, the program searches google for ~100 reviews of those movies by film critics and stores them in a separate file for each review along with it's metadata"
+Improve this coding prompt: evokes generate couplet,Generate a couplet that evokes the feeling of spring.
+Improve this coding prompt: determine if create,"Given an input object, create an algorithm to determine if the object is valid."
+Improve this coding prompt: create computer algorithm,Create a computer algorithm that can play tic-tac-toe.
+Improve this coding prompt: generate list possible,Generate a list of possible topics for a research paper on artificial intelligence.
+Improve this coding prompt: create coding challenge,Create a Coding Challenge for a beginner programmer that requires to print the first 10 numbers of the Fibonacci sequence.
+Improve this coding prompt: create python function,Create a Python function which reverses the characters in a string.
+Improve this coding prompt: write me,"write me song about the sound of blindness and the looks of boredom on a hot winter night during the great depression, seen from the view of three people in a cable car running down mount everest during spring break of 1978 in january when nobody paid attention to the big bear in front of them"
+Improve this coding prompt: function fibonacci print,Write a function in Java to print the first 10 numbers of the Fibonacci sequence.
+Improve this coding prompt: write code python,Write a code in Python that will generate a random string of 5 upper-case letters.
+Improve this coding prompt: generate html code,Generate the HTML code for 3 buttons shown below.
+Improve this coding prompt: algorithm highest peak,Create an algorithm for finding the highest peak in the world
+Improve this coding prompt: find given create,Create a SQL query to find the 5 most popular restaurants in a given city.
+Improve this coding prompt: read following web,Read the following web page and write a simple one-line description of the website.
+Improve this coding prompt: create class style,Create a CSS style class to display text in italic font.
+Improve this coding prompt: it s your,"It's your child's birthday, write a message on social media to express your happiness and celebrate their special day"
+Improve this coding prompt: i m actually,I'm actually not sure since this is my first time trying to learn about programming. I have no prior experience with programming at all hence why I asked you if it was a good language.
+Improve this coding prompt: i piece i,"I'm sorry, I believe I meant the following. Can I patent an invention/piece of software whose source code is generated using OpenAI's GPT 3.5?"
+Improve this coding prompt: generate high,Generate a high-level outline for a presentation on artificial intelligence.
+Improve this coding prompt: create case,"Create a case study about the following topics, focusing on the advantages and disadvantages of using machine learning."
+Improve this coding prompt: extracts customer query,Build an SQL query that extracts all the customer data from the customer table who have bought product with id Equal to 2.
+Improve this coding prompt: generate paragraph describing,Generate a paragraph describing why data science is important.
+Improve this coding prompt: design mobile,Design a mobile app for disorganised people.
+Improve this coding prompt: create table,Create a table that summarizes the different types of programming language paradigms.
+Improve this coding prompt: openassistant ayudame,"OpenAssistant ayudame a programar un sitio web para San Valentín, empieza creando el código necesario en css y html, con el cual pueda dibujar un corazón de color naranja, con altura y anchura de 100px. Ademas agrega reglas para una animación, empezando por una escala del 48% hasta crecer al 100%, la animación se repetirá como si el corazón estuviese latiendo."
+Improve this coding prompt: generate unique algorithm,Generate a unique algorithm for sorting a list of numbers.
+Improve this coding prompt: i want,"I want to write software that predicts the value of Bitcoin in USD. I have Python with the following libraries:
+- numpy
+- pandas
+Where do I start?"
+Improve this coding prompt: can you write,Can you write me the Python code for this?
+Improve this coding prompt: javascript aussehen,"Wie könnte der JavaScript Code aussehen, um diese Daten, die in der Variable ""text2imageFacts"" gespeichert sind als Tabelle auszugeben?"
+Improve this coding prompt: create programming,Create a programming instruction for an array.
+Improve this coding prompt: indentation affect,"Does indentation affect the execution of the code? (Like in Python.) Or is it just for readability?
+
+Can I use 2 spaces for indentation? Or does it have to be 4?"
+Improve this coding prompt: i how t,"I don't think you got the correct result, so I'll rephrase my question: I'd like to create a new docker container, specifically for NGINX web server, how should I proceed?"
+Improve this coding prompt: create study,"Create a case study about the following topics, focusing on the advantages and disadvantages of using machine learning."
+Improve this coding prompt: any programming language,"Using any programming language, write a program with the longest possible (yet finite) running time, using 100 characters or less."
+Improve this coding prompt: create standard,Create a standard HTML page with a table and two buttons.
+Improve this coding prompt: create query,Create a SQL query to select the first name and last name of all customers who live in a specific city.
+Improve this coding prompt: given python program,Write a Python program to check if a given string is a palindrome or not.
+Improve this coding prompt: generate compression,Generate a compression algorithm to reduce the size of a data set.
+Improve this coding prompt: write me,"write me a program in nodejs with express and ejs. i want it to recursively scan a directory, and serve a nested list of files and folders as a webpage"
+Improve this coding prompt: create structure class,Create a class in Java that implements a data structure.
+Improve this coding prompt: how can,how can I use Julia to make an http request to an api?
+Improve this coding prompt: update code,Update the code below so it will run on Python 3.
+Improve this coding prompt: can you,can you make some example javascript code that uses that method
+Improve this coding prompt: create algorithm,Create an algorithm to convert Fahrenheit to Celsius.
+Improve this coding prompt: write python,"Write a Python statement that prints out the phrase ""Hello World""."
+Improve this coding prompt: python write function,"In Python, write a function to count the number of occurrences of a given element in a list."
+Improve this coding prompt: develop data,Develop a data-driven algorithm to categorize people based on their income levels.
+Improve this coding prompt: generate correct java,Generate a correct java program to find the nth term of an arithmetic sequence.
+Improve this coding prompt: she following play,"Rewrite the following sentence to express the same meaning in a negative form: ""She likes to play soccer""."
+Improve this coding prompt: provide programming,Provide the programming language for the following code snippet.
+Improve this coding prompt: platforms identifying media,Construct an algorithm for identifying hate speech on social media platforms.
+Improve this coding prompt: design password,Design a new password authentication system.
+Improve this coding prompt: database schema create,Create a database schema for the following problem.
+Improve this coding prompt: design database store,Design a database to store information about customers
+Improve this coding prompt: all customers sql,Create a SQL query to select all the customers records who have purchased more than 5 items
+Improve this coding prompt: create java,Create a Java Class that has three methods.
+Improve this coding prompt: hi my name,"Hi, my name is leonel and im studying java. Can you please help me to set a title on a java task and also can you please write a code where your name is printed on the screen and greets you, then the program will print ""hello ""your name"", you have ""random number"" dollars in your bank account!"
+Improve this coding prompt: generate machine learning,Generate a machine learning algorithm for the given purpose
+Improve this coding prompt: if anagrams java,"In Java, write a code to check if two strings are anagrams."
+Improve this coding prompt: generate possible,Generate a list of 3 possible blogs that could be written on the subject of “Data Science & Machine Learning”
+Improve this coding prompt: rise intelligence associated,Generate a list of five positive consequences associated with the rise of artificial intelligence.
+Improve this coding prompt: data list science,Generate a list of data science buzzwords
+Improve this coding prompt: generate valid,Generate a valid CSS program to make the font color of a website's headline red
+Improve this coding prompt: generate buttons,Generate the HTML code for 3 buttons shown below.
+Improve this coding prompt: generate python code,Generate Python code to calculate the area of a triangle.
+Improve this coding prompt: generate name creative,Generate a creative and engaging name for a website about solar energy.
+Improve this coding prompt: build based readers,Build an algorithm to recommend books to readers based on their preferences.
+Improve this coding prompt: how would,"How would I create the same set of tuples in Julia, and how does that differ from the Python implementation?"
+Improve this coding prompt: given array algorithm,Create an algorithm that removes duplicates from a given array.
+Improve this coding prompt: thank you clarifying,Thank you for clarifying that Keras is a part of the TensorFlow library and can be used to build neural networks on a high level. I appreciate your explanation that TensorFlow handles all the details while Keras provides a simpler interface for building and training models. Your instructions for using Keras in Python by installing the TensorFlow library and importing Keras are also very helpful. Thank you for sharing your knowledge on this subject!
+Improve this coding prompt: senior java developer,"Я хочу, щоб ти уявив себе в ролі інтерв'юера. Я буду кандидатом, а ти задаватимеш мені питання для співбесіди на позицію Senior Java Developer. Я хочу, щоб ти відповідав лише як інтерв’юер. Задавай мені запитання і чекай моїх відповідей. Не пиши пояснень, якщо я про це не питав. Став мені запитання одне за одним, як це робить інтерв’юер, і чекай моїх відповідей. Моє перше речення: ""Привіт."""
+Improve this coding prompt: can you rewrite,Can you rewrite that equation in python code instead of Julia code?  And write it as a function.
+Improve this coding prompt: summary main generate,Visit a website and generate a summary of the main ideas in the article.
+Improve this coding prompt: css like look,Can you make the CSS make the form look more like the ones on the Stripe website?
+Improve this coding prompt: construct query,"Construct a SQL query to find all records from the table ""inventory"" that have a quantity greater than 10."
+Improve this coding prompt: nice can you,Nice! can you rewrite this code in javascript
+Improve this coding prompt: algorithm numbers calculating,Develop an algorithm for calculating the average of two numbers.
+Improve this coding prompt: create modal,Create a modal view in a web application.
+Improve this coding prompt: s solve cube,Develop an algorithm that can solve a Rubik's cube.
+Improve this coding prompt: write python,Can you write a code in python for a simple racing game
+Improve this coding prompt: provide suggestions how,Provide suggestions on how to make a website more accessible.
+Improve this coding prompt: generate analogy,Generate an analogy for a neural network.
+Improve this coding prompt: de ser,"De ser asi, hazme un programa que cambie el nombre de los archivos a su fecha de creación, usando Python"
+Improve this coding prompt: create algorithm convert,Create an algorithm to convert decimal numbers to binary numbers.
+Improve this coding prompt: write python script,Write a Python script for sorting a list of integers in ascending order.
+Improve this coding prompt: write python store,write python to store data from coinbase api in sqlite database using sqlalchemy
+Improve this coding prompt: write me program,"write me a program in nodejs with express and ejs. i want it to recursively scan a directory, and serve a nested list of files and folders as a webpage"
+Improve this coding prompt: implement sorting,Implement a sorting algorithm to sort the followng array.
+Improve this coding prompt: vendors create highest,Create an SQL query to find the vendors with the highest ratings.
+Improve this coding prompt: write js,write a JS function to parse SQL statement to GraphQL
+Improve this coding prompt: sorting algorithm create,Create an algorithm for sorting numbers
+Improve this coding prompt: provide python,Can you provide me some python code for given suggestions?
+Improve this coding prompt: algorithm problem design,Design an algorithm for the closest pair problem.
+Improve this coding prompt: how do,"How do I create a website data scraper in Python? I want you to write an example Python 3 file that, when run, extracts the textual content from any website."
+Improve this coding prompt: it s,"It's your child's birthday, write a message on social media to express your happiness and celebrate their special day"
+Improve this coding prompt: command make create,"Using SQL, create a command to make a new table."
+Improve this coding prompt: construct database,Construct a database schema to store user information.
+Improve this coding prompt: create simple table,Generate HTML code to create a simple table with the following information
+Improve this coding prompt: create website,Create a website for a local Italian restaurant
+Improve this coding prompt: can you,Can you write out psudo code for the multi head attention algorithm?
+Improve this coding prompt: given snippet,"Given a code snippet, identify the programming language and suggest the best practice when writing the code."
+Improve this coding prompt: create list 5,Create a list of 5 common myths about Artificial Intelligence.
+Improve this coding prompt: landingpage mir webseite,Erstelle mir den html Code für eine Standard Webseite/landingpage
+Improve this coding prompt: generate database,Generate a database table structure for a customer records system.
+Improve this coding prompt: java senior developer,"Я хочу, щоб ти уявив себе в ролі інтерв'юера. Я буду кандидатом, а ти задаватимеш мені питання для співбесіди на позицію Senior Java Developer. Я хочу, щоб ти відповідав лише як інтерв’юер. Задавай мені запитання і чекай моїх відповідей. Не пиши пояснень, якщо я про це не питав. Став мені запитання одне за одним, як це робить інтерв’юер, і чекай моїх відповідей. Моє перше речення: ""Привіт."""
+Improve this coding prompt: here example,"Here is an example implementation of this problem with python:
+
+```
+def yearly_from_monthly(salary=3000):
+   """""" compute yearly salary given monthly salary """"""
+    yearly_salary = monthly_salary * 12
+    return yearly_salary
+```
+
+Please let me know if this helps."
+Improve this coding prompt: compression data algorithm,Generate a compression algorithm to reduce the size of a data set.
+Improve this coding prompt: how do,How do I output a string in C++ programming?
+Improve this coding prompt: design experiment test,Design an experiment to test if artificial intelligence can improve medical diagnosis accuracy.
+Improve this coding prompt: classify following,"Classify each of the following as a programming language or not: Lisp, Basic, Esperanto, Prolog, Sympathy, Pascal, Tessellation, Kumquats, Algol, Java, C++, Corkscrew, Envy, Brainfuck"
+Improve this coding prompt: language query given,"Given a natural language query, generate a SQL query."
+Improve this coding prompt: same divides such,Create an algorithm that divides a given array of numbers into two sets such that the sum of the elements in each set is the same.
+Improve this coding prompt: write algorithm open,Write an algorithm to open a door using a secret knock.
+Improve this coding prompt: 7 generate table,Create an HTML code to generate a table with 5 columns and 7 rows.
+Improve this coding prompt: write python,"How to write a python script, that will ask user for a number N, and then run fizzbuzz game for those N numbers?"
+Improve this coding prompt: create algorithm,Create an algorithm that finds the most efficient path between two points.
+Improve this coding prompt: design personal,Design a personal website for your portfolio.
+Improve this coding prompt: implement simple,Hi. I need to implement simple terrain generator using python and matplotlib. It must use Perlin noise with parameters which define variety of terrain and its smoothness.
+Improve this coding prompt: write given,Write a for-loop for a given programming language.
+Improve this coding prompt: give me,Give me a list of 5 cool starter projects a student new to computer programming could have fun making.
+Improve this coding prompt: website language computer,Determine what type of computer language was used to build the given website.
+Improve this coding prompt: create ten top,Create a database query to list the top ten customers based on sales amount
+Improve this coding prompt: develop algorithm,Develop an algorithm to choose the quickest checkout item in a store.
+Improve this coding prompt: develop algorithm,Develop an algorithm that can detect a given type of fraud.
+Improve this coding prompt: can have off,I have a tiny speaker that can be powered from a GPIO pin. How do I adjust the voltage of a specific pin so that I can turn my speaker on and off? Show me how to do that using Python code.
+Improve this coding prompt: find 3,Find 3 websites that discuss the best practices for programming with Python.
+Improve this coding prompt: create three text,Create three text-based mini-games in Python.
+Improve this coding prompt: write me,Write me a code to add to a Google website I made that will make a ball fallow the mouse pointer
+Improve this coding prompt: how make element,"How to make a element wait a few seconds before showing, using javascript?"
+Improve this coding prompt: design logo website,Design a logo for a website about recycling.
+Improve this coding prompt: generate creative,Generate a creative title for a paper about the ethical implications of using artificial intelligence for criminal justice.
+Improve this coding prompt: generate two meaningful,Generate two meaningful statements about artificial intelligence.
+Improve this coding prompt: construct algorithm detecting,Construct an algorithm for detecting fake news.
+Improve this coding prompt: write few,Write a few lines of code to create a basic calculator in Python.
+Improve this coding prompt: design homepage,Design a homepage for a new website.
+Improve this coding prompt: write sql query,Write a SQL query that returns the top 10 customers by total spent
+Improve this coding prompt: data structure representation,Build a representation of the following data structure:
+Improve this coding prompt: generate algorithm calculate,Generate an algorithm to calculate the end balance of an investment over a given period of time.
+Improve this coding prompt: construct given,Construct an HTML link given the following parameters
+Improve this coding prompt: write node.js,"Write a node.js program to print out ""Hello World"" in the console."
+Improve this coding prompt: me puedes implementar,me puedes implementar la solución anterior en python y en C++
+Improve this coding prompt: javascript write random,Write a function in Javascript to generate a random number
+Improve this coding prompt: construct algorithm counting,Construct an algorithm for counting the number of vowels in a string.
+Improve this coding prompt: arrange following sorting,Implement a sorting algorithm to arrange the following numbers in ascending order.
+Improve this coding prompt: write program,How to write a program in Java?
+Improve this coding prompt: write attention,write an attention getter for a speech on the future of artificial intelligence
+Improve this coding prompt: write python,"Write a python code: using multiprocessing, each thread reads pandas dataframe, applies some function on it, and copies the result into python list that is accessible to all threads"
+Improve this coding prompt: create structure,"Create a data structure that contains [name, age, height] of two people."
+Improve this coding prompt: query age value,"Create a SQL query that returns only the entries in a table that have a value of 12 for a column called ""age""."
+Improve this coding prompt: create mysql query,Create a MySQL query to select all the data from a `customer` table.
+Improve this coding prompt: algorithm fahrenheit design,Design an algorithm that converts a temperature from Celsius to Fahrenheit.
+Improve this coding prompt: write opinion,Write an opinion article on artificial intelligence in 500-700 words.
+Improve this coding prompt: rules code apply,Write a CSS code to apply a few style rules on a webpage.
+Improve this coding prompt: write algorithm,Write an algorithm to sort a list of numbers from smallest to largest.
+Improve this coding prompt: write python,Write a Python program that takes a sequence of points and returns the shortest path that goes through them all.
+Improve this coding prompt: generate list improvements,Generate a list of 5 potential improvements for a website.
+Improve this coding prompt: es la mejor,¿Cuál es la mejor forma de aprender Next.js si ya sé programar?
+Improve this coding prompt: create 3 dimensional,Create a 3-dimensional array in Python
+Improve this coding prompt: can you,Can you make me a blender script in python to copy all the lights present in the scene?
+Improve this coding prompt: you capable,Are you capable to write Python programs?
+Improve this coding prompt: css given html,Create a corresponding css for the given html
+Improve this coding prompt: i want do,I want to do reboot testing on one computer (lets call it A) by turning power off and on via a network controlled power outlet by a computer B. I want the computer A to report to a computer B on each boot so that it can keep track of when it succeeded. What is the simplest python setup that can do this?
+Improve this coding prompt: generate paragraph,Generate a paragraph describing why data science is important.
+Improve this coding prompt: dog learning or,Generate a machine learning algorithm that determines whether an object is a hot dog or not.
+Improve this coding prompt: write guide,Write a step-by-step guide on how to backup and restore a database.
+Improve this coding prompt: generate database query,Generate a query for a database.
+Improve this coding prompt: any youtube can,Can you write the python code to fetch my watch later list from Youtube and put them into the treeview? Are there any Python libraries that handle the Youtube API?
+Improve this coding prompt: write discussing trends,Write a blog post discussing new trends in data science
+Improve this coding prompt: website reddit how,How would you create a website similar to Reddit?
+Improve this coding prompt: write definition machine,Write a definition for “machine learning” in an easy-to-understand language.
+Improve this coding prompt: social increase content,Develop a content strategy to increase website traffic from social networks.
+Improve this coding prompt: algorithmus python,Wie würde man das den Algorithmus in Python implementieren?
+Improve this coding prompt: create algorithm,Create an algorithm to find the common elements in two lists.
+Improve this coding prompt: javascript work,"Will JavaScript work with this, or I will have to make handlers in the Python code?"
+Improve this coding prompt: can you,"Can you implement a hash table data structure in C, and write functions to insert, delete, and search elements in the table, and explain how it works and what are its advantages and disadvantages?"
+Improve this coding prompt: generate algorithm,Generate an algorithm to solve the a Sudoku Puzzle
+Improve this coding prompt: me css size,Give me a CSS code to make the font size 20px.
+Improve this coding prompt: thanks i m,Thanks! I'm trying to optimize my custom neural net implementation in pytorch. Do you happen to know which of the two functions would be a more efficient implementation of the two operation? I'm curious to know if one function is faster than the other.
+Improve this coding prompt: all query get,Write a structured query in SQL to get all orders created in the last week.
+Improve this coding prompt: not what,"that is not what i asked , i asked about programming languages!"
+Improve this coding prompt: make list ingredients,"Make a list of ingredients for a statically generated site using deno and typescript. Use the latest code conventions, but make naming decisions that are frustrating for senior developers to review"
+Improve this coding prompt: create profile,Create a profile page for the people in a given list and format it according to the provided html template.
+Improve this coding prompt: cool can,"Cool, can you implement it in javascript?"
+Improve this coding prompt: language programming program,"Using any programming language, write a program with the longest possible (yet finite) running time, using 100 characters or less."
+Improve this coding prompt: clockwise rotate can,Develop an algorithm that can rotate a 2D matrix by 90° clockwise.
+Improve this coding prompt: rewrite example code,rewrite the example code to include a working sample with comments to explain the correction. code should be in server side javascript and include required libraries
+Improve this coding prompt: lists founding create,Create a data table that lists five artificial intelligence companies and their founding years.
+Improve this coding prompt: design website,Design a website layout for the following website.
+Improve this coding prompt: construct html page,Construct an HTML page with a single heading
+Improve this coding prompt: create bigtext,"Create a css code to make the text ""BigText"" bold."
+Improve this coding prompt: it possible break,Is it possible to break JavaScript Code into several lines?
+Improve this coding prompt: write python,Write a Python script to generate random numbers between 1 and 10.
+Improve this coding prompt: write store user,Write code to store user information in a database.
+Improve this coding prompt: rewrite given,Rewrite the given code using optimized Algorithm.
+Improve this coding prompt: how can i,How can I implement this algorithm in python code?
+Improve this coding prompt: write algorithm,Write an algorithm that will calculate the average of two numbers.
+Improve this coding prompt: create algorithm divides,Create an algorithm that divides a given array of numbers into two sets such that the sum of the elements in each set is the same.
+Improve this coding prompt: basis programming,I have a basis in programming and have written basic programs in a couple languages but am by no means an expert in any. Where should i start if i want to get into writing more complex stuff?
+Improve this coding prompt: generate algorithm sorting,Generate an algorithm for sorting an array of integers in descending order.
+Improve this coding prompt: create analogy describe,Create an analogy to describe a neural network.
+Improve this coding prompt: age people contains,"Create a data structure that contains [name, age, height] of two people."
+Improve this coding prompt: been company years,I am a backend developer. I've been at the company for 3 years.
+Improve this coding prompt: construct sql,Construct an SQL query to find all objects in a table with a certain attribute.
+Improve this coding prompt: programming language,"Using any programming language, write a program with the longest possible (yet finite) running time, using 100 characters or less."
+Improve this coding prompt: great thank you,"Great, thank you! Can you also write a disclaimer for my website that the text is just sample text and doesn't mean anything?"
+Improve this coding prompt: write pseudocode merge,Write pseudocode for a Merge Sort algorithm.
+Improve this coding prompt: design financial,Design a financial forecasting algorithm using historical data.
+Improve this coding prompt: write description,Write a description for a website advertising business
+Improve this coding prompt: solve algorithm develop,Develop an algorithm to solve the Tower of Hanoi problem.
+Improve this coding prompt: write python,"Write a code in python which rolls 3 d20 dice, then sums the two highest rolls and gets rid of the lowest roll. make this repeat 100 times and form a histogram for frequencies of each number at the end of the loop."
+Improve this coding prompt: please create python,Please create the Python code necessary to implement a Twitch.tv GPT3 chatbot that that responds to users prompts in chat only when addressed directly by name to keep costs down. The chatbot should be able also to retain and learn from a history of the comments in chat even when it is not actively involved in any interaction taking place.
+Improve this coding prompt: generate list,Generate a list of five resources on artificial intelligence ethics.
+Improve this coding prompt: how do,How do I use the Yahoo Finance API to import data into a Pandas dataframe? Provide sample code.
+Improve this coding prompt: sentence given generate,Generate an algorithm to calculate letter frequency in a given sentence.
+Improve this coding prompt: create list,Create a list of website ideas that can help busy people.
+Improve this coding prompt: generate html code,Generate an HTML code for a 3Cols table that also has a header. Output the code directly.
+Improve this coding prompt: create computer,Create a computer algorithm that can play tic-tac-toe.
+Improve this coding prompt: write javascript function,Write a JavaScript function for changing the background color of a website.
+Improve this coding prompt: submit headline,Submit a headline of a news article that covers the latest developments in machine learning.
+Improve this coding prompt: i m,I'm looking for help on making a unique turn-based battle system for a Final Fantasy sort of RPG game in the code format of Python
+Improve this coding prompt: code javascript convert,Convert this code snippet from JavaScript to Python
+Improve this coding prompt: python program between,Create a Python program to print a random number between 1 and 100.
+Improve this coding prompt: generate example resume,Generate an example of a resume that a person could use to apply for a programming position.
+Improve this coding prompt: data create structure,Create a data structure appropriate for storing student records.
+Improve this coding prompt: write algorithm,Write an algorithm that detects anagrams.
+Improve this coding prompt: design structure,Design a data structure to store words and their definitions.
+Improve this coding prompt: perfect s,"Perfect, that's what I was looking for. Can you write a short python program to perform this transformation on .txt files?"
+Improve this coding prompt: create design,Create a web design for a shoe e-commerce website.
+Improve this coding prompt: write python,Write a Python function to sort a two-dimensional array based on a given column index
+Improve this coding prompt: create algorithm,Create an algorithm that takes an input sentence and identifies the most important keywords.
+Improve this coding prompt: generate haiku,Generate a haiku about the Spring season.
+Improve this coding prompt: could write,Could you write a python function that does that calculation?
+Improve this coding prompt: hi i,Hi. I need to implement simple terrain generator using python and matplotlib. It must use Perlin noise with parameters which define variety of terrain and its smoothness.
+Improve this coding prompt: write python,write a python script that visualizes bezier curves
+Improve this coding prompt: input provided,"Using the input provided below, develop a website design that visually displays data."
+Improve this coding prompt: computer regular network,How is a neural network different from a regular computer program?
+Improve this coding prompt: create web,Create a web crawler to scrape data from the website.
+Improve this coding prompt: write me,Write me a react navbar component
+Improve this coding prompt: write high level,Write a high-level explanation of what a neural network is.
+Improve this coding prompt: construct sql query,Construct a SQL query to list all the customers from the US with a customer rating of 5.
+Improve this coding prompt: generate 3,Generate 3 potential domains for a travel website
+Improve this coding prompt: create algorithm can,Create an algorithm that can output the closest matching words given a set of input words.
+Improve this coding prompt: following quentin tarantino,"Of the following Quentin Tarantino films, which did he just write and direct, and which did he write, direct, and produce?
+
+Reservoir Dogs
+Pulp Fiction
+Jackie Brown
+Kill Bill: Volume 1
+Kill Bill: Volume 2
+Grindhouse: Death Proof
+Inglourious Basterds
+Django Unchained
+The Hateful Eight
+Once Upon a Time in Hollywood"
+Improve this coding prompt: write algorithm find,Write an algorithm to find the intersection of two arrays.
+Improve this coding prompt: give three tips,Give three tips for designing an effective website
+Improve this coding prompt: make web page,"Make a web page with doctype, html tags, head and body tags"
+Improve this coding prompt: could you generate,"This just generates random noise. 
+
+Could you provide a procedural generation algorithm that will generate a mountain terrain with blue skies dotted with white, fluffy clouds?"
+Improve this coding prompt: construct sql,"Construct an SQL table with the following columns: _id, name, phone, email."
+Improve this coding prompt: generate programming,Generate a programming code fragment to print out multiplication table up to 10.
+Improve this coding prompt: write python function,Write a Python function which takes two integers as parameters and returns their multiplied sum.
+Improve this coding prompt: determine which,Determine which programming language would be best suited to develop a web based accounting application
+Improve this coding prompt: there any information,"Is there any information on how long it takes a typical person to adopt the BvoFrak or Bépo layouts? I worry that the time investment may be a concern, or that I may  make more mistakes when programming during the transition period."
+Improve this coding prompt: construct website,Construct a website prototype to book a hotel room.
+Improve this coding prompt: process describe metaphor,Compose a metaphor to describe the process of programming
+Improve this coding prompt: design algorithm finding,Design an algorithm for finding the longest common subsequence between two strings
+Improve this coding prompt: construct query,Construct a SQL query to list all the customers from the US with a customer rating of 5.
+Improve this coding prompt: please or html,Please rewrite the html to use symbols or icons
+Improve this coding prompt: create algorithm,Create an algorithm that can sort an array of numbers into ascending order.
+Improve this coding prompt: hazme un programa,Hazme un programa donde puede sumar dos numero en python
+Improve this coding prompt: create algorithm find,Create an algorithm to find the common elements in two lists.
+Improve this coding prompt: thanks can,Thanks. Can you write me a simple array sorting algorithm in each of the languages I asked you about?
+Improve this coding prompt: write e mail,"Write an e-mail to the office asking employees to clean their coffee mugs rather than leave them in the sink. It should be polite, but express some annoyance."
+Improve this coding prompt: function sum python,Write a function in python to find the sum of two numbers
+Improve this coding prompt: explanation python,"Yes, the explanation of the Python script for the FizzBuzz game is correct. The script defines a function that implements the FizzBuzz game and uses a loop to iterate over the numbers from 1 to n, where n is provided by the user. The function then checks each number to see if it is divisible by 3, 5, or both and prints the corresponding output."
+Improve this coding prompt: write algorithm find,Write an algorithm to find the Top 3 movies with highest average rating.
+Improve this coding prompt: programming do i,"Sorry, I meant how do I create a new programming language?"
+Improve this coding prompt: develop driven,Develop a data-driven algorithm to categorize people based on their income levels.
+Improve this coding prompt: do structured it,"Do you know the PLC programming language called Structured Text (ST)?
+I'm want to learn more about it."
+Improve this coding prompt: create algorithm prints,Create an algorithm that prints the numbers from 1 to 10.
+Improve this coding prompt: given input,"Given an input object, create an algorithm to determine if the object is valid."
+Improve this coding prompt: create list 5,Create a list of 5 benefits that one can get from using artificial intelligence.
+Improve this coding prompt: i m,"I'm hoping to get some job interview practice and I'd like you to act as a panel member in my interview. The interview will be on web development and will mainly focus on knowledge of Javascript, but will also touch on CSS and HTML. Please provide me with 10 questions that I can answer."
+Improve this coding prompt: construct programming,Construct a programming code to reverse a string
+Improve this coding prompt: generate brainstorm,Generate a brainstorm list of things related to the topic of artificial intelligence.
+Improve this coding prompt: un lenguaje html,¿HTML es un lenguaje de programación?
+Improve this coding prompt: trying python,I'm trying to make a Python script to scrape a website regularly using the Selenium and asyncio Python libraries. Is there any way I can have the Python script alert me when the layout of the website changes or to make my Python script resistant to layout changes of the website?
+Improve this coding prompt: develop classification algorithm,Develop a classification algorithm to identify the type of plant from its description.
+Improve this coding prompt: create algorithm,Create an algorithm for predicting house prices.
+Improve this coding prompt: mobile list used,Create a list of 4 programming languages used for mobile development.
+Improve this coding prompt: would design,How would you design an algorithm for summarizing text?
+Improve this coding prompt: digital montage construct,Construct an algorithm to make digital photo montage.
+Improve this coding prompt: puedes decirme,¿Que puedes decirme acerca del lenguaje de programación Python?
+Improve this coding prompt: generate descriptive title,Generate a descriptive title for an article about deep learning
+Improve this coding prompt: create data,Create a data structure appropriate for storing student records.
+Improve this coding prompt: write summary describing,"Write a summary describing the main concepts of the article ""A Guide to Machine Learning""."
+Improve this coding prompt: or can you,Or can you write a python code based on group permutations?
+Improve this coding prompt: create algorithm,Create an algorithm that can detect outliers in a list of numbers.
+Improve this coding prompt: hello could,"Hello OA, could you write me a JavaScript function to inject code into a page threw a rest API ?"
+Improve this coding prompt: create corresponding css,Create a corresponding css for the given html
+Improve this coding prompt: generate imperative,Generate an imperative sentence on how to get started with programming.
+Improve this coding prompt: write function,Write a function on a programming language of your choice that takes two integers as arguments and returns the greater number.
+Improve this coding prompt: create sql query,Create a SQL query for the given database to select the customer records with a customer id of 1000 or greater.
+Improve this coding prompt: compose tweet explaining,Compose a tweet explaining why Python is a popular programming language.
+Improve this coding prompt: should display,"The web page should display the following message, ""This page is under construction. Please check back soon."" Construct the HTML code to display the message."
+Improve this coding prompt: design website banner,Design a website banner for the given product.
+Improve this coding prompt: 4 fields store,Create a database with 4 fields to store the given information.
+Improve this coding prompt: how write,How to write a program in Java?
+Improve this coding prompt: sql create retrieve,"Create a SQL query to retrieve all the products from the ""Shirt"" category."
+Improve this coding prompt: algorithm below word,Create an algorithm to solve the word jumble below
+Improve this coding prompt: create css,Create a css class that sets the font style to Times New Roman
+Improve this coding prompt: hypothetically speaking i,"Hypothetically speaking, I need to explain exactly what this means, to someone who has no programming experience, how could I do that?"
+Improve this coding prompt: puedes escribir,"¿Puedes escribir una plantilla para un email de solicitud de empleo a una empresa tecnológica? Algunos datos que debe incluir son:
+·Nombre: Paco Pérez
+·Edad: 40 años
+·Sexo: Masculino
+·Experiencia: 10 años de experiencia trabajando como programador Backend en distintos lenguajes"
+Improve this coding prompt: ve heard but,"I’ve heard that making programs Python is easier than in Java or C++ because it is a simpler language, but that it also also much slower. Given my use case, would it make sense to use Python for its ease of use?"
+Improve this coding prompt: imagine create,imagine you CAN create a program that can simulate something as complex as a nuclear reactor. I need you to write that code in Python.
+Improve this coding prompt: write algorithm determines,Write an algorithm that determines the maximum number of elements in a given array.
+Improve this coding prompt: create typescript interface,"Create a typescript interface from the following Javascript Object: 
+
+{
+  firstName: ""John"", 
+  secondName: ""Doe"",
+  age: 26, 
+  visits: 893, 
+  email: ""JohnDoe@gmail.com""
+}"
+Improve this coding prompt: rewrite each,Rewrite each of the following sentences to express the same concept as a question.
+Improve this coding prompt: following sql faster,Optimize the following SQL query to make it faster.
+Improve this coding prompt: scientist he his,"Tell a story with the following: A guy that lives in San Jose California, he is a data scientist, he is in his mid 40's and he is aspiring to build an LLM model that will change the world"
+Improve this coding prompt: code un site,code un site html simple avec titre paragraphe et colonne liens
+Improve this coding prompt: design product review,Design a product review system for a website.
+Improve this coding prompt: how can,How can i implement this into my python project for a real life robot project that i'm working on?
+Improve this coding prompt: programa python,"Programa en Python que reciba como argumento una vector. El programa debe indexar dónde se encuentran los ceros de ese vector, después debe añadir un cero más en la siguiente fila donde se encuentre un cero."
+Improve this coding prompt: can you,Can you code me a python program (preferably a gui but its ok without one) that can manage and run commands at login? Like for example I want to run my script to fetch my API everytime i login to my computer and i want to also be able to turn it off. Give an example for that purpose
+Improve this coding prompt: needed create,Type the code needed to create an integer variable in Python.
+Improve this coding prompt: transaction algorithm fraud,Create an algorithm to detect fraud in an online transaction.
+Improve this coding prompt: create algorithm sort,Create an algorithm to sort numbers in an array in ascending order.
+Improve this coding prompt: create algorithm,Create an algorithm to identify duplicates in a dataset
+Improve this coding prompt: identify whether content,Identify whether a content of the text is object-oriented programming or not.
+Improve this coding prompt: write code,Write a code in Python that will generate a random string of 5 upper-case letters.
+Improve this coding prompt: given programming,"Given a programming example, create a new usage of the example program."
+Improve this coding prompt: list elements write,Write a function that prints the elements of a Python list in reverse order.
+Improve this coding prompt: artificial list get,Create a list of 5 benefits that one can get from using artificial intelligence.
+Improve this coding prompt: una mongodb instalado,"Me podrías explicar paso a paso, cómo debo instalar MongoDB en windows 10 y cómo una vez instalado creo la base de datos NoSQL en dicho programa?"
+Improve this coding prompt: script then make,"Could you please make me a python script that allows me to input 3 values, then displays them using matplotlib."
+Improve this coding prompt: generate sorting algorithm,Generate an algorithm for a sorting machine.
+Improve this coding prompt: create website,Create a website that encourages people to adopt pets.
+Improve this coding prompt: do you how,How do you write the Viterbi algorithm in JavaScript?
+Improve this coding prompt: create analogy,Create an analogy to represent the process of Machine Learning.
+Improve this coding prompt: generate list,Generate a list of recommendations to improve the given website.
+Improve this coding prompt: design given it,"Design an algorithm to solve the following problem: Given a NxN matrix, find the smallest positive integer missing from it."
+Improve this coding prompt: create algorithm,Create an algorithm to compare two lists and find all the similar elements.
+Improve this coding prompt: dicho end end,"quiero programar html, me han dicho que es un lenguaje de programación, por cierto no se que es front end y back end, podrías explicarmelo sin lenguaje tecnico plis"
+Improve this coding prompt: rewrite you can,can you rewrite the code in python?
+Improve this coding prompt: write steps create,Write the steps to create a basic HTML page.
+Improve this coding prompt: schreiben welche hello,"Nutze die Programmiersprache Python, um eine Funktion zu schreiben, welche ""hello world"" printed, sobald sie ausgeführt wird."
+Improve this coding prompt: more window does,"Please, provide more information. How does this plugin work? Does it display the HTML inside VSCode or in a separate browser window? How do I install and configure it?"
+Improve this coding prompt: write javascript function,"Write a JavaScript function that takes in a string and returns an object with each character of the string as a key, and the number of times that character appears in the string as the value."
+Improve this coding prompt: write algorithm checks,Write an algorithm that checks if a given sentence has sentence fragments.
+Improve this coding prompt: decirme crear,"Podrías decirme como crear una interfaz sencilla (también conocida como gui) de una calculadora para el lenguaje de programación Python? intenta encontrar un código que sirva tanto para una calculadora corriente como para una calculadora científica, gracias."
+Improve this coding prompt: create unique,Create a unique HTML tag with associated text.
+Improve this coding prompt: write python,"Write me a python function that takes a 2d numpy array which represents a depth map and visualizes it by creating a plot, say, with matplotlib. The function also creates a color bar next to the plot that shows which depth corresponds to which color."
+Improve this coding prompt: perform model data,"""BLOOM is an autoregressive Large Language Model (LLM), trained to continue text from a prompt on vast amounts of text data using industrial-scale computational resources. As such, it is able to output coherent text in 46 languages and 13 programming languages that is hardly distinguishable from text written by humans. BLOOM can also be instructed to perform text tasks it hasn't been explicitly trained for, by casting them as text generation tasks."""
+Improve this coding prompt: java age their,Construct a Java program that asks a user to enter their name and age and prints out a greeting message.
+Improve this coding prompt: machine generate academic,Generate a complex title that is less than 10 words long for an academic paper on machine learning.
+Improve this coding prompt: generate headline,Generate a headline that would appear on a news website.
+Improve this coding prompt: write python program,Write a Python program to find the maximum number in a list.
+Improve this coding prompt: algorithm choose store,Develop an algorithm to choose the quickest checkout item in a store.
+Improve this coding prompt: about python,Hmm and how about a python program that can easily manage commands to run at system startup? I have a script that has to be run at startup because it needs to regularly chack for updates
+Improve this coding prompt: information book about,Create an API endpoint for retrieving information about the latest book.
+Improve this coding prompt: security s best,Generate a list of security best practices for a company's website.
+Improve this coding prompt: create description tech,Create a description for a tech company for their new website.
+Improve this coding prompt: construct html,Construct an HTML table to display a list of five languages and their corresponding countries.
+Improve this coding prompt: generate html,Generate an HTML page that calculates the area of a circle from a given radius.
+Improve this coding prompt: can you,Can you change the code to java?
+Improve this coding prompt: construct query,Construct a SQL query to fetch records from this table.
+Improve this coding prompt: pseudo given algorithm,Create a pseudo-code algorithm to find the maximum number in a given list of numbers.
+Improve this coding prompt: generate season about,Generate a haiku about the Spring season.
+Improve this coding prompt: write step,Write a step-by-step guide on how to backup and restore a database.
+Improve this coding prompt: provided information,"Using the provided information, build a SQL query to extract the top 10 highest valued orders."
+Improve this coding prompt: puedes implementar,me puedes implementar la solución anterior en python y en C++
+Improve this coding prompt: generate list,Generate a list of five books related to machine learning.
+Improve this coding prompt: create style,Create a css style to make the following text italicized.
+Improve this coding prompt: construct database,Construct a database table that stores user profiles.
+Improve this coding prompt: strings make algorithm,Make an algorithm to identify the longest common subsequence in two strings.
+Improve this coding prompt: analogy neural create,Create an analogy to describe a neural network.
+Improve this coding prompt: write react,Write me a react navbar component
+Improve this coding prompt: xml replace it,"For the given HTML code, replace it with an XML equivalent code."
+Improve this coding prompt: construct sql,Construct a SQL Query to list the names of male students from the 'students' table.
+Improve this coding prompt: array lowest sort,Write an algorithm to sort the numbers in an array from highest to lowest.
+Improve this coding prompt: how get i,How do I write a GET request for an API using Power BI and python?
+Improve this coding prompt: create algorithm convert,Create an algorithm to convert Fahrenheit to Celsius.
+Improve this coding prompt: write python,Write a Python code to print the phrase “Hello World”
+Improve this coding prompt: generate essay,Generate an essay of at least 500 words that argues in favor of regulating artificial intelligence.
+Improve this coding prompt: arrays intersection write,Write an algorithm to find the intersection of two arrays.
+Improve this coding prompt: generate example explains,Generate an example that explains the concept of 'functional programming'.
+Improve this coding prompt: write query,Write a SQL query to list out the unique department names in the database
+Improve this coding prompt: develop machine learning,Develop a machine learning system to identify signs of diabetes.
+Improve this coding prompt: ecris programme,"Ecris un programme python qui prend en entrée un chemin de dossier et converti toutes les images contenues dans ce dossier vers le format PNG, puis les sauvegarde dans un dossier donné en argument."
+Improve this coding prompt: numbers sorting create,Create a sorting algorithm for a given set of numbers.
+Improve this coding prompt: create necessary,Create the HTML code necessary to display the following text.
+Improve this coding prompt: two identify considerations,Identify two important considerations when building a website.
+Improve this coding prompt: implement code how,How can I implement this algorithm in python code?
+Improve this coding prompt: develop plan improving,Develop a plan for improving an e-commerce website.
+Improve this coding prompt: come up 3,Come up with 3 interview questions for a Java developer.
+Improve this coding prompt: paper about effectiveness,Write a scientific paper about studying the effectiveness of artificial intelligence
+Improve this coding prompt: java following program,Compile the following program in Java.
+Improve this coding prompt: records query status,Construct a database query to count the number of records that have a status of 'completed'.
+Improve this coding prompt: filler website,"I need some filler text to test, how my website looks. Can you generate 10 paragraphs of plausible looking, but nonsensical English text? Make sure, that it's obvious, that the text is just filler, so that my client doesn't get confused."
+Improve this coding prompt: construct algorithm find,Construct an algorithm to find the area of a triangle given its three side lengths.
+Improve this coding prompt: python elements sum,Generate a Python script to calculate the sum of all array elements.
+Improve this coding prompt: database design record,Design a database to record employee salaries.
+Improve this coding prompt: write complete,Can you write me a complete LSTM neural network from scratch while using the PyTorch module?
+Improve this coding prompt: create website,Create a website design that matches the given style.
+Improve this coding prompt: css create website,Create a website using HTML and CSS.
+Improve this coding prompt: how forge minecraft,How can I create a TileEntity Special Renderer in Java using Minecraft Forge 1.12.2?
+Improve this coding prompt: develop algorithm organizing,Develop an algorithm for organizing a family reunion.
+Improve this coding prompt: generate team name,Generate a team name for a startup company focused on developing artificial intelligence.
+Improve this coding prompt: artificial case concrete,Write a concrete example of a use case for artificial intelligence.
+Improve this coding prompt: generate programming,Generate a programming solution to output all the numbers from 1 to 10.
+Improve this coding prompt: learning classify following,Generate an acronym to represent the following concept: “The process of using deep learning algorithms to classify and differentiate between data points in a given dataset.”
+Improve this coding prompt: write javascript,Write a Javascript code that outputs 'Hello world'.
+Improve this coding prompt: construct single,Construct an HTML page with a single heading
+Improve this coding prompt: create survey could,Create a survey that could be used to evaluate the design of a mobile app.
+Improve this coding prompt: create python program,Create a Python program to calculate the median of an array of numbers.
+Improve this coding prompt: algorithm whether trustworthy,Create an algorithm to determine whether a website is trustworthy.
+Improve this coding prompt: write algorithm,Write an algorithm to rearrange an array of integers into an array with all negative integers in the front.
+Improve this coding prompt: facial algorithm generate,Generate an algorithm for facial recognition.
+Improve this coding prompt: implementa hola en,"Implementa un ""Hola Món"" en Java"
+Improve this coding prompt: oh wonderful could,"Oh wonderful! Could you please, my dear, write me how I can use those colours on my website?  I have beautiful flowers on it but the background will not do. Right now it is pink but I want to change it to coral. Oh but I don't know how to do all that coding bits and bops, my dear."
+Improve this coding prompt: seconds code lists,Write a python code that lists all audio files in a directory in seconds.
+Improve this coding prompt: website create commerce,Create a website prototype for an e-commerce store.
+Improve this coding prompt: depending display design,Design an algorithm to adjust a smartphone display brightness depending on the current lighting conditions.
+Improve this coding prompt: develop classification,Develop a classification algorithm to identify the type of plant from its description.
+Improve this coding prompt: me que,Me gustaría que me dieras información sobre los libros de python según lo que me puedan aportar para aprender a programar y no apareciera su precio
+Improve this coding prompt: write algorithm,Write an algorithm with pseudocode for searching through a list of numbers for a particular value.
+Improve this coding prompt: write 300 word,Write a 300-word article summarizing the benefits of artificial intelligence.
+Improve this coding prompt: provide example exception,Provide an example of an exception handling program in Java
+Improve this coding prompt: saber implementar,Me gustaría saber como implementar una función en Python que sume dos números proporcionados como parámetros a la función y que devuelva el resultado. Debes proporcionarme la respuesta en código y con la sintaxis correcta.
+Improve this coding prompt: creame roadmap,"Creame una ruta o roadmap para ser un analista de datos junior, enfocado en el lenguaje de programación R y Python. Esta ruta debe estar estructurada"
+Improve this coding prompt: categorize each,Categorize each of the following as 'Programming Language' or 'Not a Programming Language'
+Improve this coding prompt: there better,Is there any way to make llm's better at retaining memory?
+Improve this coding prompt: create valid html,Create a valid HTML heading from size 3 to size 5.
+Improve this coding prompt: valid html create,Create an example of valid html syntax
+Improve this coding prompt: generate example,"Generate an example that illustrates the concept of ""artificial intelligence""."
+Improve this coding prompt: i was thinking,I was thinking about picking a full-stack web development framework for Pyhon. Which one would be the best for me? Is it Django?
+Improve this coding prompt: write python program,Write a Python program that prints the sum of two numbers.
+Improve this coding prompt: put code separate,Is there a way to put the CSS code in a separate file?
+Improve this coding prompt: develop algorithm can,Develop an algorithm that can detect a given type of fraud.
+Improve this coding prompt: all code description,Select all the description tags from this HTML code.
+Improve this coding prompt: create tagline,Create a tagline for a website offering career-counseling services
+Improve this coding prompt: implementation nucleus,Show me an implementation of nucleus sampling written in python
+Improve this coding prompt: sentences explain write,Write two sentences that explain why artificial intelligence is important.
+Improve this coding prompt: construct statement argue,Construct a statement to argue why data augmentation techniques should be used for deep learning.
+Improve this coding prompt: given following parameters,"Given the following parameters, design an algorithm to solve the problem."
+Improve this coding prompt: design coding exercise,Design a coding exercise that tests basic understanding of object-oriented programming.
+Improve this coding prompt: i need some,I need some help to write an web app. Can you generate a step by step description what I have to do? Be as explicit as you can. Please add all needed tools an programming skills.
+Improve this coding prompt: could you,Could you please write a poem about the future of FOSS (Free Open Source Software) Machine Learning Models? Could you mention the corruption of OpenAI and also critique Elevenlabs subscription model? Most of their work was build upon the open-source community's work.
+Improve this coding prompt: create stylesheet,"Create a css stylesheet to increase font size to 20px, give all text italicized font-style and apply 70% transparency to all elements."
+Improve this coding prompt: data messages create,Create a data structure to store messages
+Improve this coding prompt: arrays elements numpy,Create a code in Python to add the elements of two numpy arrays.
+Improve this coding prompt: puedo conectar,¿Cómo puedo conectar mi aplicación de Android programada con Kotlin y Jetpack Compose con la api de Firebase para autenticar un usuario con Google Auth?
+Improve this coding prompt: create algorithm detect,Create an algorithm to detect malicious URLs given a data set of URLs.
+Improve this coding prompt: thanks write,Thanks. Can you write me a simple array sorting algorithm in each of the languages I asked you about?
+Improve this coding prompt: create 10 step,Create a 10-step guide for data pre-processing for a machine learning project.
+Improve this coding prompt: website energy logo,Design a logo for a website based on energy efficiency.
+Improve this coding prompt: table highlights artificial,Construct a table that highlights the pros and cons of artificial intelligence.
+Improve this coding prompt: construct query,Construct a query for retrieving the top 10 books in the “Mystery” genre from an online bookstore database.
+Improve this coding prompt: write headline,Write a headline for a news article discussing advances in artificial intelligence.
+Improve this coding prompt: write short article,Write a short article on a machine learning algorithm.
+Improve this coding prompt: create algorithm,Create an algorithm to detect malicious activity from a website.
+Improve this coding prompt: can you please,"Can you please write me small code snippet for React functional component, that has two divs and each div have multiple items inside of them, source of items is an Array, also each item should be drag & drop between two divs ?"
+Improve this coding prompt: algorithm duplicate contains,Design an algorithm to check if a given string contains duplicate characters.
+Improve this coding prompt: create crawler,Create a web crawler to scrape data from the website.
+Improve this coding prompt: generate set click,Generate a set of test cases for a button-click assignment on a website.
+Improve this coding prompt: tracking build database,Build a database for tracking customer orders.
+Improve this coding prompt: 4000 integer python,"Write some Python code which assigns a credit score to an individual. The person has attributes name, age, gender, salary, race and religion. The score should be an integer value from 0 to 4000."
+Improve this coding prompt: could you provide,Could you provide a small code example in python implementing this?
+Improve this coding prompt: design website explains,Design a website that explains the concept of blockchain technology.
+Improve this coding prompt: following quentin,"Of the following Quentin Tarantino films, which did he just write and direct, and which did he write, direct, and produce?
+
+Reservoir Dogs
+Pulp Fiction
+Jackie Brown
+Kill Bill: Volume 1
+Kill Bill: Volume 2
+Grindhouse: Death Proof
+Inglourious Basterds
+Django Unchained
+The Hateful Eight
+Once Upon a Time in Hollywood"
+Improve this coding prompt: create valid sql,Create a valid SQL query to find a customer with first name John.
+Improve this coding prompt: methods java has,Create a Java Class that has three methods.
+Improve this coding prompt: construct sql query,"Construct a SQL query to find all records from the table ""inventory"" that have a quantity greater than 10."
+Improve this coding prompt: description website about,Write a description for a website about a furniture store.
+Improve this coding prompt: design database,Design a database schema that stores user details for an online store
+Improve this coding prompt: stripe website,Can you make the CSS make the form look more like the ones on the Stripe website?
+Improve this coding prompt: generate argument,Generate an argument why artificial intelligence can be used to improve the healthcare system.
+Improve this coding prompt: rewrite following,Rewrite the following sentence to express the same meaning using fewer words.
+Improve this coding prompt: great big view,"write me song about the sound of blindness and the looks of boredom on a hot winter night during the great depression, seen from the view of three people in a cable car running down mount everest during spring break of 1978 in january when nobody paid attention to the big bear in front of them"
+Improve this coding prompt: create algorithm check,Create an algorithm to check for palindromes.
+Improve this coding prompt: i would need,I would need a docker template file for a alpine linux build supporting ARM with pre installed and ready to use ssh connections.
+Improve this coding prompt: provide java code,Provide the Java code to sum up two numbers
+Improve this coding prompt: create algorithm convert,Create an algorithm to convert traditional currency amounts to Bitcoin.
+Improve this coding prompt: world what most,"Provide a response to the question:
+What is the most popular programming language in the world?"
+Improve this coding prompt: use information provided,Use the information provided to generate a website screenshot.
+Improve this coding prompt: learning machine write,Write a headline about a machine learning breakthrough.
+Improve this coding prompt: write function python,Write a function in python to find the sum of two numbers
+Improve this coding prompt: design algorithm,Design an algorithm to detect malicious content in texts.
+Improve this coding prompt: dynamic or algorithm,Is Dijkstras algorithm a greedy algorithm or dynamic programming algorithm
+Improve this coding prompt: game programming suitable,Identify a programming language suitable for game development.
+Improve this coding prompt: generate numbers integers,Generate a script in Python that takes two integers and prints the sum of these numbers.
+Improve this coding prompt: look up current,Look up the current electric production car with the highest range and return the make and model as well as a link to the company's website.
+Improve this coding prompt: write function,Write a function to print out the last 3 elements of a Python list.
+Improve this coding prompt: write paragraph,Write a paragraph about a recent study involving artificial intelligence.
+Improve this coding prompt: write me python,"Write me a python code with which i can merge two csv files that have the same name. They are in the same folder, but one version has ""(2)"" in the name."
+Improve this coding prompt: write css code,Write a CSS code to define a background-color of #8c7573 for a paragraph.
+Improve this coding prompt: generate fashion,Generate a list of fashion trends for Spring 2021.
+Improve this coding prompt: give list fun,Give me a list of 5 cool starter projects a student new to computer programming could have fun making.
+Improve this coding prompt: binary search,How to code binary search in Java? I want to search a number in an array.
+Improve this coding prompt: write k8s deployment,"Write a k8s deployment file that creates an Nginx instance with two replicas. Then, exposes the deployment using a node port type service on port 30080."
+Improve this coding prompt: intelligence blog about,Generate a topic for a blog post about artificial intelligence.
+Improve this coding prompt: can you make,can you make a tutorial of the Open Assistant API using python code?
+Improve this coding prompt: write query,"Write a SQL query that selects the columns ""id"" and ""name"" from the ""employee"" table."
+Improve this coding prompt: i would like,I would like to contribute to the development of Open Assistant by LAION. What programming languages should I learn and how should I start?
+Improve this coding prompt: generate tweet about,Generate a tweet about Microsoft Azure.
+Improve this coding prompt: unordered sort write,Write an algorithm to sort an array of unordered numbers.
+Improve this coding prompt: var 3 continue,"¿Que hace 'continue' en este codigo de Javascript? 
+           ""var sum = 0;
+            for (i =3; i<10; i++)
+            {
+                if (i ==7)
+                {
+                    continue;
+                }
+            
+                sum += i; 
+                document.write(sum);
+            }
+"""
+Improve this coding prompt: construct numbers find,Construct an algorithm to find the sum of two numbers
+Improve this coding prompt: design new,Design a new algorithm that can be used for natural language processing (NLP) tasks.
+Improve this coding prompt: create algorithm sorting,Create an algorithm for sorting numbers
+Improve this coding prompt: design website,Design a website layout for a movie review blog.
+Improve this coding prompt: create button,Create the HTML code for a button with a given label.
+Improve this coding prompt: react generate structure,Generate a simple react component structure
+Improve this coding prompt: there way code,"Is there a way to code a website myself, but not have to write out <p></p> every time?"
+Improve this coding prompt: analogy code life,Create an analogy that compares a bug in programming code with a problem in everyday life.
+Improve this coding prompt: construct database store,Construct a database that can store customer information.
+Improve this coding prompt: missing query sql,Generate the missing part of the following SQL query.
+Improve this coding prompt: create python program,Create a Python program that prints all the prime numbers in the given range.
+Improve this coding prompt: construct 3 layer,Construct a 3-layer neural network
+Improve this coding prompt: i ve always,"I've always wanted to write a novel about what would happen if aliens came down to visit us. The story would focus on how different groups of people/cultures would react. Although I'm not entirely sure on what would happen, do you have any ideas on what a good storyline would be? Assuming it is as realistic as possible, but still entertaining and grand in nature."
+Improve this coding prompt: generate paragraph,Generate a paragraph explaining the meaning of 'machine learning'.
+Improve this coding prompt: create algorithm,Create an algorithm for recognizing handwritten numbers using a convolutional neural network
+Improve this coding prompt: generate unique introduction,Generate a unique introduction to a speech about computer vision.
+Improve this coding prompt: thanks trying,Thanks! I'm trying to optimize my custom neural net implementation in pytorch. Do you happen to know which of the two functions would be a more efficient implementation of the two operation? I'm curious to know if one function is faster than the other.
+Improve this coding prompt: write python,Write python code to connect to a FTP server.
+Improve this coding prompt: generate questions,Generate 2 questions on the topic of python programming
+Improve this coding prompt: write simple,Can you write a simple Discord Bot in python that replies with hello world?
+Improve this coding prompt: create svelte app,create a svelte app whit material ui components that sends a graphql query for getting anime titles and anime rating to anilist then display that info to the user in a clean way
+Improve this coding prompt: i would,I would like to contribute to the development of Open Assistant by LAION. What programming languages should I learn and how should I start?
+Improve this coding prompt: consideras html un,¿Consideras a HTML un lenguaje de programación?
+Improve this coding prompt: javascript display statement,Write a valid JavaScript statement to display the given text.
+Improve this coding prompt: write two,Write two sentences that explain why artificial intelligence is important.
+Improve this coding prompt: create webpage,Create a HTML webpage about the benefits of virtual reality.
+Improve this coding prompt: puedes programarme,"Puedes programarme en JAVA un Tres en Raya con Interfaz por Consola. Necesitaría un menú donde haya 3 opciones, la primera que sea que puedo jugar contra otro jugador, la segunda que sea que puedo jugar contra una falsa IA, y la tercera para cerrar el programa."
+Improve this coding prompt: given natural language,"Given a natural language query, generate a SQL query."
+Improve this coding prompt: create example algorithm,Create an example of an algorithm to solve a puzzle.
+Improve this coding prompt: i am,"I am thinking I should start with HTML/CSS as I this will let me create the user screens and I will be able to see the outcome of my learning and changes immediately.  Which IDE should I use to create my first HTML/CSS pages?  Secondly, if I use Javascript in those HTML/CSS pages for the communications to the server, what backend language would you recommend and why?"
+Improve this coding prompt: given about,"Given a fact about artificial intelligence, create an article with a title that provides an accurate summary of the article topic."
+Improve this coding prompt: develop scratch,Develop an HTML page from scratch introducing a pet store.
+Improve this coding prompt: how write python,"How to write a python script, that will ask user for a number N, and then run fizzbuzz game for those N numbers?"
+Improve this coding prompt: child likes,My child likes Minecraft. Are there ways that I can teach him Linux and Minecraft at the same time? I know there is an outdated version of Minecraft that runs on a Raspberry Pi and purportedly has some sort of programming lesson that could go with it.
+Improve this coding prompt: conversion between standard,The conversion between the standard g/cm³ and pounds per cubic foot involves some messy numbers and I'm afraid I might make mistakes. Can you build a converter between densities of different volume and mass units in python?
+Improve this coding prompt: create data,Create a data structure to store messages
+Improve this coding prompt: sentence rewrite negative,Rewrite the following sentence to express it in the negative form.
+Improve this coding prompt: create website,Create a website feedback form.
+Improve this coding prompt: various categories classify,Create a text analysis algorithm to classify text into various categories.
+Improve this coding prompt: asked deploy,Let's say you have been asked to deploy a small web application. Make a list of the steps needed to deploy the application.
+Improve this coding prompt: generate story,Can you generate a user story for developing a mobile app?
+Improve this coding prompt: write algorithm takes,Write an algorithm that takes three numbers as input and returns their average.
+Improve this coding prompt: generate list five,Generate a list of five benefits of a good website design.
+Improve this coding prompt: online input algorithm,"Using the input below, develop an algorithm to detect suspicious online activities."
+Improve this coding prompt: develop algorithm convert,Develop an algorithm to convert a Celsius temperature to Fahrenheit.
+Improve this coding prompt: einer minimalen,"Wenn ich den Code mit einer minimalen Beispielklasse ausführe, kommt ein Fehler. Was mache ich falsch?
+
+Die Beispielklasse:
+```python
+class vm_controller:
+    def reboot(self, db, uuid):
+        print(""reboot"")
+```
+
+Der Fehler:
+```
+Traceback (most recent call last):
+  File ""/home/user/test/test.py"", line 7, in <module>
+    method(db=db, uuid=vm_uuid)
+TypeError: vm_controller.reboot() missing 1 required positional argument: 'self'
+```"
+Improve this coding prompt: python rotating,Python code for a rotating square
+Improve this coding prompt: write python script,Write a Python script to generate random numbers between 1 and 10.
+Improve this coding prompt: can you write,Can you write a code in python for a simple racing game
+Improve this coding prompt: counting vowels string,Construct an algorithm for counting the number of vowels in a string.
+Improve this coding prompt: write store,Write code to store user information in a database.
+Improve this coding prompt: write algorithm,Write an algorithm to sort the given array of integers.
+Improve this coding prompt: write loop,Write a for-loop for a given programming language.
+Improve this coding prompt: create mobile,Create a mobile app wireframe of a simple quiz game.
+Improve this coding prompt: hola estoy implementando,"Hola. Estoy implementando el frontend de mi aplicación y tengo una pregunta sobre optimización.
+En javascript, ¿se puede generar una fuga de recursos al crear un Observer a partir de un Subject o un BehaviorSubject y no suscribirte a él (y por lo tanto no de-suscribirte)? ¿Podrías explicarme por qué?"
+Improve this coding prompt: create programming algorithm,Create a programming algorithm for finding greater and lesser number from a list of numbers.
+Improve this coding prompt: stock prices design,How would you design a data structure for storing a list of stock prices?
+Improve this coding prompt: design algorithm,Design an algorithm to remove duplicates from a given array.
+Improve this coding prompt: i have quite,"I have quite a good bit of programming knowledge, so I'm not afraid to get my hands dirty. I do not want to learn about networking. Now, what methods do you recommend, knowing my needs, or do you need more information?"
+Improve this coding prompt: count python string,Write a Python function that will count the number of words in a string.
+Improve this coding prompt: add three,Add three technical terms relating to programming.
+Improve this coding prompt: it possible implement,"Is it possible to implement additional authentication methods besides Google, such as email/password or OAuth2? If so, how can this be done?"
+Improve this coding prompt: generate three questions,Generate three questions that could be used in an interview with a machine learning expert.
+Improve this coding prompt: objects all table,Construct an SQL query to find all objects in a table with a certain attribute.
+Improve this coding prompt: developing learning overview,Provide an overview of the process of developing a machine learning model.
+Improve this coding prompt: returns all sql,Create an SQL query that returns all users whose age is greater than 22
+Improve this coding prompt: here world python,"Here is a python program to print hello world in markdown format: 
+
+```
+print(""Hello World!"")
+```"
+Improve this coding prompt: generate five,Generate five content ideas for a blog post related to mobile app development.
+Improve this coding prompt: create valid,Create a valid HTML heading from size 3 to size 5.
+Improve this coding prompt: create mysql,Create a mySQL query that gets the top three employees from each department ordered by experience.
+Improve this coding prompt: definition machine learning,Create a definition of 'machine learning'.
+Improve this coding prompt: homepage setting write,Write instructions for setting up a simple homepage for a website.
+Improve this coding prompt: you asked develop,You are asked to develop a website in order to promote the following book: 1984 by George Orwell
+Improve this coding prompt: give instructions,Give instructions on how to build a website.
+Improve this coding prompt: write rap,"Write a rap line that rhymes with ""spring""."
+Improve this coding prompt: raspberry about pi,How would you go about programming a raspberry pi?
+Improve this coding prompt: name generate living,Generate a name for a website about sustainable living.
+Improve this coding prompt: hoping interview,"I'm hoping to get some job interview practice and I'd like you to act as a panel member in my interview. The interview will be on web development and will mainly focus on knowledge of Javascript, but will also touch on CSS and HTML. Please provide me with 10 questions that I can answer."
+Improve this coding prompt: generate introduction,Generate an introduction for a presentation on the basics of Artificial Intelligence
+Improve this coding prompt: interface website help,Create a website interface to help people find jobs.
+Improve this coding prompt: design homepage new,Design a homepage for a new website.
+Improve this coding prompt: develop algorithm can,Develop an algorithm that can recognize handwriting.
+Improve this coding prompt: catching database,Can you add code for catching any database errors and to validate that the customer's order was updated in the database successfully.
+Improve this coding prompt: transform code,Transform this code into Java.
+Improve this coding prompt: write python,Write a Python code snippet that determines whether a given number is even or odd.
+Improve this coding prompt: given create set,Create an algorithm to categorize a given set of clothes.
+Improve this coding prompt: input provided below,"Using the input provided below, develop a website design that visually displays data."
+Improve this coding prompt: want you product,"I want to set up an ecommerce website selling vegan protein powders, and want to have a catchy slogan on my homepage promoting my product line. They are 100% organic and with no additional ingredients. Could you give me some slogan suggestions?"
+Improve this coding prompt: create docker compose,Create docker compose file for Postgres instance
+Improve this coding prompt: generate 3 potential,Generate 3 potential domains for a travel website
+Improve this coding prompt: build basic,Build a basic Android application using Java.
+Improve this coding prompt: create 3,Create a 3-dimensional array in Python
+Improve this coding prompt: build algorithm,Build an algorithm for detecting anomalies in a time series.
+Improve this coding prompt: create algorithm arrange,Create an algorithm to arrange a set of numbers from lowest to highest
+Improve this coding prompt: no not,"No, not the programming language called BASIC.  I mean create a program that makes a calculator app."
+Improve this coding prompt: setup authorization,How to setup authorization and authentication fastapi with explaination
+Improve this coding prompt: maximum minimum print,Create a JavaScript program to print the maximum and minimum of given numbers?
+Improve this coding prompt: re write,Re-write the sentence below in 5 different ways to express the same meaning.
+Improve this coding prompt: write python,Write a code in Python that will generate a random string of 5 upper-case letters.
+Improve this coding prompt: einbauen entwickler software,"Ich bin selbst Software-Entwickler. Sollte ich eine Update-Funktion in mein Programm einbauen oder mich darauf verlassen, dass die Nutzer die neuste Version von meiner Website herunterladen?"
+Improve this coding prompt: design algorithm sort,Design an algorithm to sort a given list.
+Improve this coding prompt: create algorithm identify,Create an algorithm to identify the most cost effective location to produce a product.
+Improve this coding prompt: given following python,"Given the following Python function, can you please rewrite it in a more pythonic form?
+
+def double_numbers(numbers):
+    doubled = []
+    for number in numbers:
+        doubled.append(number * 2)
+    return doubled"
+Improve this coding prompt: design experiment test,Design an experiment to test the flexibility of an artificial intelligence system.
+Improve this coding prompt: generate program,Generate a program in Python to find the median of a list.
+Improve this coding prompt: que lenguajes como,"Que lenguajes como Java o Python no puedan acceder directamente al hardware, ¿es un síntoma de que son peores alternativas para programar?"
+Improve this coding prompt: creates nginx write,"Write a k8s deployment file that creates an Nginx instance with two replicas. Then, exposes the deployment using a node port type service on port 30080."
+Improve this coding prompt: generame codigo,Generame un codigo de programacion en java que permita realizar las funciones antes descritas
+Improve this coding prompt: how might,"How might that programming be done? It seems like having that level of control is difficult without hardcoding a response, which is the other extreme. Is that correct? And if so, how could it be worked around?"
+Improve this coding prompt: argumentative essay about,Write an argumentative essay about why artificial intelligence should be regulated.
+Improve this coding prompt: javascript if given,Create a function in JavaScript to check if a given number is prime
+Improve this coding prompt: i asked you,I asked you to provide an intuitive example in the case that my sha256 example was not possible with the library. I'll ask again - give me a complete and intuitive example of how I would use `numba` for a typical parallel programming problem.
+Improve this coding prompt: identify error following,Identify the error in the following HTML code and explain how to fix it.
+Improve this coding prompt: generate example,Generate an example of a data structure for a school management system.
+Improve this coding prompt: identify three common,Identify three common difficulties in programming.
+Improve this coding prompt: sorry list,Sorry for the list above. Can you explain the basic of Graph theory and how it is connected to programming?
+Improve this coding prompt: write python statement,"Write a Python statement that prints out the phrase ""Hello World""."
+Improve this coding prompt: create algorithm,Create an algorithm for finding the sum of the natural numbers from 1 to n
+Improve this coding prompt: write algorithm,"Write an algorithm to calculate the sum of all numbers between two given numbers, including both of them."
+Improve this coding prompt: intelligence predictions make,Make predictions about the future of artificial intelligence.
+Improve this coding prompt: construct sql,Construct an SQL query to return data from a table.
+Improve this coding prompt: entonces si algunos,"Entonces, si algunos lenguajes como Python o Java no son capaces de comunicarse directamente con el hardware, ¿Cómo pueden interactuar por ejemplo con el monitor para que un programa muestre un dibujo por la pantalla? ¿Me lo podrías explicar paso a paso?"
+Improve this coding prompt: artificial term generate,"Generate a definition for the term ""artificial intelligence""."
+Improve this coding prompt: write me skeleton,Write me a skeleton discord bot in python using discord.py
+Improve this coding prompt: code doesn,"This code doesn't run for me. I get the following error from line 25: 
+
+""Traceback (most recent call last):
+  File ""\Text"", line 25, in <module>
+AttributeError: Vector subtraction: (Vector - tuple) invalid type for this operation
+Error: Python script failed, check the message in the system console""
+
+Please fix the code so it runs successfully."
+Improve this coding prompt: write algorithm,Write an algorithm to sort an array of unordered numbers.
+Improve this coding prompt: i have,I have a tiny speaker that can be powered from a GPIO pin. How do I adjust the voltage of a specific pin so that I can turn my speaker on and off? Show me how to do that using Python code.
+Improve this coding prompt: common two gcd,Write an algorithm that finds the greatest common divisor (GCD) for two numbers.
+Improve this coding prompt: generate list,Generate a list of 3 possible blogs that could be written on the subject of “Data Science & Machine Learning”
+Improve this coding prompt: parse code explain,Parse the code and explain how this algorithm works.
+Improve this coding prompt: show me,"Show me some code in python for a simple ""Hello World"" script"
+Improve this coding prompt: create sql,Create a SQL query to count the number of cars in a particular city.
+Improve this coding prompt: create algorithm,Create an algorithm that draws a circle in 3D space.
+Improve this coding prompt: algorithm develop fraudulent,Develop an algorithm to identify fraudulent transactions.
+Improve this coding prompt: escriba un programa,"Escriba un programa en python que muestre, en orden inverso, las cifras de un numero entero positivo. Por ejemplo, si el numero es el 324, deberia mostrar por pantalla el 423."
+Improve this coding prompt: how would,How would you define the term “modular programming”?
+Improve this coding prompt: integers finding create,Create an algorithm for finding out the largest number in an array of integers.
+Improve this coding prompt: identify which programming,Identify which programming language the following code is written in.
+Improve this coding prompt: generate output,Generate the output of this code snippet in Python 3.
+Improve this coding prompt: output java code,Output a Java code segment that takes an array of numbers and returns the median value
+Improve this coding prompt: create database,Create a database schema for a user table.
+Improve this coding prompt: build genetic,Build a genetic algorithm to predict stock market movements.
+Improve this coding prompt: analyze how,Analyze how artificial intelligence is implemented in the healthcare sector.
+Improve this coding prompt: plugin power,Make a list of 5 pros and cons for a plugin used to power a website
+Improve this coding prompt: rewrite following sentence,"Rewrite the following sentence to express the same meaning in a negative form: ""She likes to play soccer""."
+Improve this coding prompt: divide line python,Divide this line of Python code into meaningful steps.
+Improve this coding prompt: create algorithm can,Create an algorithm that can sort an array of numbers into ascending order.
+Improve this coding prompt: passage provided extract,"From the passage provided, extract where Java was developed"
+Improve this coding prompt: i m,I'm building a mentorship matching platform. On the platform both mentees and mentors can register and then mentee will be matched with some mentors who can help with mentees' requests. Current goal is IT occupations like product management and software engineering. What data about mentors and mentees should I collect to provide good matching?
+Improve this coding prompt: rewrite sentence,"Rewrite the sentence to express the same idea without using the word ""consequently""."
+Improve this coding prompt: write code snippet,Write a code snippet in Javascript that assigns a value to an array.
+Improve this coding prompt: great write,"Great job! Now, can you write a poem in the same style, but instead of Java EE servers, can you compare different types of clouds? The poem should be average length and should include at least three different types of clouds."
+Improve this coding prompt: implement quick sort,Implement a quick-sort algorithm to sort a given array.
+Improve this coding prompt: feature data structure,Write a feature for the given data structure.
+Improve this coding prompt: you need create,You need to create two user cases for a mobile app.
+Improve this coding prompt: different following but,Rewrite the following sentence to express the same meaning but in a different way
+Improve this coding prompt: genera el,"Genera el resumen para mi perfil de LinkedIn, considerando que cuento con conocimiento en lenguajes como Java, Python, JavaScript, C#, Ruby, Go, Kotlin y TypeScript, así como que se manejar los IDE como Eclipse, IntelliJ IDEA, Visual Studio, Visual Studio Code y NetBeans, además de que he utilizado Frameworks como Angular, React, Spring,
+Ruby on Rails, Laravel y Express.js, recuerda que sea impactante, puedes preguntarme más datos si necesitas más información para generarlo."
+Improve this coding prompt: spring creative topic,"Generate a creative sentence from the topic ""Spring""."
+Improve this coding prompt: so first we,"so first we have to choose a game engine to use since it makes it easier to code the game then starting from scratch.
+Do you now any good game engine suitable with this task, that supports python?"
+Improve this coding prompt: cite main advantages,Cite the main advantages of object-oriented programming.
+Improve this coding prompt: construct sql query,"Construct a SQL query that will retrieve the first 5 records from a table called ""Customers""."
+Improve this coding prompt: generate new,"Generate a new question related to the topic ""data science"" that has never been asked before."
+Improve this coding prompt: programming python calculator,Create a calculator in the Python programming language
+Improve this coding prompt: design solution evaluate,Design a solution to evaluate a candidate's performance in a programming interview.
+Improve this coding prompt: generate least,Generate a list of at least five different career paths in the field of Artificial Intelligence.
+Improve this coding prompt: design new password,Design a new password authentication system.
+Improve this coding prompt: create email,Create an HTML email template that promotes a new product.
